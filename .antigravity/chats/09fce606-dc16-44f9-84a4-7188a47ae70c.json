@@ -40,6 +40,18 @@
       "created_at": "2026-12-06T06:35:48.152Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "9760de99-ce42-4cd1-9b0d-988196a5d0a2",
+      "role": "agent",
+      "content": "네, 채팅과 작업 공간은 정상적으로 연결되어 있고 작업 내용도 자동으로 저장됩니다.\n\n혹시 **GitHub 저장소** 연결을 물어보신 거라면, 아직 연결되지 않은 상태예요. 연결하려면 채팅 상단의 **GitHub 아이콘**을 눌러 저장소를 연결하시면 됩니다. (연결하면 지금까지의 작업 기록도 함께 올라갑니다.)",
+      "status": "completed",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "504ae457-60c6-42b5-8734-859b731d00f8",
+      "created_at": "2026-12-06T06:35:59.348Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
